@@ -1,0 +1,9 @@
+project: savantenvs/libsurvive
+target: device-config
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/device-config/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_device_config
+    libfuzzer: true
+    timeout: 10

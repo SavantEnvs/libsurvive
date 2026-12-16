@@ -1,0 +1,400 @@
+0.001988 INFO LOG Recording to 'rework-tracker-cal-attempt.rec.gz' Compression: 1
+0.002059 OPTION center-on-lh0 b 0
+0.002063 OPTION haptic-on-calibrate b 0
+0.002066 OPTION normalize-lighthouse-angle f 0.000000
+0.002071 OPTION max-error f 0.100000
+0.002075 OPTION max-cal-error f 0.050000
+0.002079 OPTION failures-to-reset i -1
+0.002082 OPTION successes-to-reset i -1
+0.002086 OPTION seed-poser s BaryCentricSVD
+0.002090 OPTION required-meas i 8
+0.002094 OPTION time-window i 1613200
+0.002095 OPTION v i 100
+0.002098 OPTION blacklist-devs s 
+0.002100 OPTION configfile s ./src/test_cases/libsurvive-extras-data/tests/tracker-cal-attempt.rec.gz.json
+0.002102 OPTION init-configfile s /dev/null
+0.002105 OPTION disable-calibrate b 0
+0.002106 OPTION force-calibrate b 1
+0.002109 OPTION force-ootx b 0
+0.002113 OPTION lighthousecount i 0
+0.002116 OPTION lighthouse-gen i 0
+0.002120 OPTION output-callback-stats f 0.000000
+0.002121 OPTION threaded-posers b 0
+0.002124 OPTION lighthouse-0-disable b 0
+0.002128 OPTION lighthouse-1-disable b 0
+0.002131 OPTION lighthouse-2-disable b 0
+0.002134 OPTION lighthouse-3-disable b 0
+0.002136 OPTION lighthouse-max-update f 0.010000
+0.002138 OPTION lighthouse-max-nudge-distance f 0.100000
+0.002140 OPTION lighthouse-update-velocity f 0.100000
+0.002145 OPTION light-error-threshold f -1.000000
+0.002148 OPTION min-report-time f -1.000000
+0.002150 OPTION report-covariance i -1
+0.002154 OPTION report-sampled-cloud f 0.000000
+0.002158 OPTION report-ignore-start i 0
+0.002162 OPTION report-ignore-threshold f 0.100000
+0.002167 OPTION light-ignore-threshold f 1.000000
+0.002171 OPTION light-required-obs i 16
+0.002175 OPTION light-max-error f -1.000000
+0.002179 OPTION kalman-light-variance f 0.010000
+0.002183 OPTION obs-cov-scale f 1.000000
+0.002187 OPTION kalman-obs-axisangle b 0
+0.002192 OPTION obs-pos-variance f 1.000000e-06
+0.002197 OPTION obs-rot-variance f 1.000000e-07
+0.002201 OPTION use-raw-obs b 0
+0.002205 OPTION show-raw-obs b 0
+0.002209 OPTION light-error-for-lh-confidence b 0
+0.002216 OPTION process-weight-jerk f 1874161.000000
+0.002219 OPTION process-weight-acc f 0.000000
+0.002223 OPTION process-weight-ang-vel f 60.000000
+0.002227 OPTION process-weight-vel f 0.000000
+0.002230 OPTION process-weight-pos f 0.000000
+0.002234 OPTION process-weight-rot f 0.000000
+0.002238 OPTION process-weight-acc-bias f 1.000000e-08
+0.002241 OPTION process-weight-gyro-bias f 1.000000e-08
+0.002245 OPTION kalman-minimize-state-space b 1
+0.002249 OPTION kalman-use-error-space b 1
+0.002252 OPTION kalman-joint-model-lightcap f -1.000000
+0.002255 OPTION kalman-joint-lightcap-minimum-sensors i 5
+0.002258 OPTION kalman-lightcap-minimum-sensors i 5
+0.002262 OPTION kalman-initial-imu-variance f 0.000000
+0.002266 OPTION kalman-initial-acc-scale-variance f 1.000000e-06
+0.002270 OPTION kalman-initial-acc-bias-variance f 1.000000e-06
+0.002274 OPTION kalman-initial-gyro-variance f 1.000000e-06
+0.002277 OPTION kalman-zvu-moving f -1.000000
+0.002281 OPTION kalman-zvu-stationary f 1.000000e-05
+0.002285 OPTION kalman-zvu-no-light f 1.000000e-04
+0.002289 OPTION kalman-zvu-no-light-time f 0.100000
+0.002293 OPTION kalman-noise-model i 0
+0.002296 OPTION imu-acc-norm-penalty f 0.000000
+0.002301 OPTION imu-acc-variance f 1.000000e-03
+0.002305 OPTION imu-gyro-variance f 3.046170e-05
+0.002314 OPTION light-batch-size i 32
+0.002319 OPTION kalman-obj-obs-adaptive b 0
+0.002323 OPTION kalman-obj-obs-max-error f -1.000000
+0.002327 OPTION kalman-obj-obs-iterations i 10
+0.002331 OPTION kalman-obj-obs-jacobian-mode i 0
+0.002335 OPTION kalman-obj-obs-step-size f -1.000000
+0.002339 OPTION kalman-obj-obs-error-state-model b 1
+0.002343 OPTION kalman-obj-imu-adaptive b 0
+0.002348 OPTION kalman-obj-imu-max-error f -1.000000
+0.002351 OPTION kalman-obj-imu-iterations i 0
+0.002355 OPTION kalman-obj-imu-jacobian-mode i 0
+0.002359 OPTION kalman-obj-imu-step-size f -1.000000
+0.002362 OPTION kalman-obj-imu-error-state-model b 1
+0.002366 OPTION kalman-obj-zvu-adaptive b 0
+0.002370 OPTION kalman-obj-zvu-max-error f 0.000000
+0.002374 OPTION kalman-obj-zvu-iterations i 0
+0.002378 OPTION kalman-obj-zvu-jacobian-mode i 0
+0.002383 OPTION kalman-obj-zvu-step-size f -1.000000
+0.002387 OPTION kalman-obj-zvu-error-state-model b 1
+0.002391 OPTION kalman-obj-lightcap-adaptive b 0
+0.002396 OPTION kalman-obj-lightcap-max-error f 0.100000
+0.002400 OPTION kalman-obj-lightcap-iterations i 10
+0.002404 OPTION kalman-obj-lightcap-jacobian-mode i 0
+0.002409 OPTION kalman-obj-lightcap-step-size f -1.000000
+0.002412 OPTION kalman-obj-lightcap-error-state-model b 1
+0.002416 OPTION kalman-joint-lightcap-adaptive b 0
+0.002420 OPTION kalman-joint-lightcap-max-error f 0.100000
+0.002424 OPTION kalman-joint-lightcap-iterations i 10
+0.002428 OPTION kalman-joint-lightcap-jacobian-mode i 0
+0.002432 OPTION kalman-joint-lightcap-step-size f -1.000000
+0.002436 OPTION kalman-joint-lightcap-error-state-model b 1
+0.002440 OPTION optimizer-ftol f 0.000000
+0.002444 OPTION optimizer-xtol f 1.000000e-04
+0.002448 OPTION optimizer-gtol f 0.000000
+0.002452 OPTION optimizer-covtol f 0.000000
+0.002457 OPTION optimizer-epsfcn f 0.000000
+0.002461 OPTION optimizer-stepfactor f 0.000000
+0.002464 OPTION optimizer-douserscale i 0
+0.002469 OPTION optimizer-maxiter i 0
+0.002473 OPTION optimizer-maxfev i 0
+0.002478 OPTION optimizer-normtol f 5.000000e-05
+0.002482 OPTION optimizer-nprint i 0
+0.002505 OPTION mpfit-disable-filter b 0
+0.002509 OPTION mpfit-quat-model b 0
+0.002513 OPTION mpfit-lh-scale-correction f 0.000000
+0.002518 OPTION mpfit-lh-offset-correction f 0.000000
+0.002522 OPTION mpfit-no-pair-calc b 0
+0.002528 OPTION mpfit-optimize-scale-threshold f -1.000000
+0.002532 OPTION mpfit-current-pos-bias f -1.000000
+0.002536 OPTION mpfit-current-rot-bias f -1.000000
+0.002539 OPTION record-rawlight b 1
+0.002542 OPTION record-imu b 1
+0.002544 OPTION record-cal-imu b 0
+0.002547 OPTION record-angle b 1
+0.002549 OPTION record-data-matrices i 0
+0.002552 OPTION record s rework-tracker-cal-attempt.rec.gz
+0.002556 OPTION record-stdout b 0
+0.002560 OPTION report-in-imu b 0
+0.002564 OPTION use-external-lighthouse b 0
+0.002567 OPTION serialize-device-config b 0
+0.002571 OPTION serialize-ootx b 0
+0.002576 OPTION move-threshold-gyro f 0.075000
+0.002582 OPTION move-threshold-acc f 0.030000
+0.002587 OPTION move-threshold-ang f 0.020000
+0.002592 OPTION filter-threshold-ang-per-sec f 50.000000
+0.002596 OPTION filter-light-outlier-criteria f 0.500000
+0.002601 OPTION filter-variance-minimum f 0.050000
+0.002605 OPTION filter-outlier-minimum-count i 11
+0.002608 OPTION kalman-lighthouse-up-variance f -1.000000
+0.002612 OPTION kalman-lighthouse-initial-pos-variance f 0.100000
+0.002615 OPTION kalman-lighthouse-initial-rot-variance f 0.010000
+0.002618 OPTION kalman-pos-variance-per-sec f 0.000000
+0.002621 OPTION kalman-rot-variance-per-sec f 0.000000
+0.002623 OPTION kalman-bsd-variance f 0.000000
+0.002626 OPTION kalman-bsd-phase-variance f 0.000000
+0.002629 OPTION kalman-bsd-curve-variance f 0.000000
+0.002632 OPTION kalman-bsd-tilt-variance f 0.000000
+0.002635 OPTION kalman-bsd-ogeephase-variance f -100.000000
+0.002639 OPTION kalman-bsd-ogeemag-variance f -100.000000
+0.002642 OPTION kalman-bsd-gibpha-variance f 0.000000
+0.002645 OPTION kalman-bsd-gibmag-variance f 0.000000
+0.002648 OPTION kalman-lighthouse-imu-adaptive b 0
+0.002652 OPTION kalman-lighthouse-imu-max-error f 0.100000
+0.002655 OPTION kalman-lighthouse-imu-iterations i 10
+0.002657 OPTION kalman-lighthouse-imu-jacobian-mode i 0
+0.002660 OPTION kalman-lighthouse-imu-step-size f -1.000000
+0.002663 OPTION kalman-lighthouse-imu-error-state-model b 1
+0.002667 OPTION kalman-lighthouse-obs-adaptive b 0
+0.002670 OPTION kalman-lighthouse-obs-max-error f 0.000000
+0.002673 OPTION kalman-lighthouse-obs-iterations i 10
+0.002677 OPTION kalman-lighthouse-obs-jacobian-mode i 0
+0.002680 OPTION kalman-lighthouse-obs-step-size f -1.000000
+0.002683 OPTION kalman-lighthouse-obs-error-state-model b 1
+0.002687 OPTION globalscenesolver i 1
+0.002689 OPTION gss-threaded b 0
+0.002693 OPTION gss-desired-coverage i 30
+0.002695 OPTION gss-auto-floor-height b 0
+0.002698 OPTION playback-replay-pose b 1
+0.002703 OPTION playback-replay-external-pose b 0
+0.002864 OPTION playback s ./src/test_cases/libsurvive-extras-data/tests/tracker-cal-attempt.rec.gz
+0.002868 OPTION playback-factor f 0.000000
+0.002874 OPTION playback-start-time f -1.000000
+0.002880 OPTION playback-time f -1.000000
+0.002885 OPTION run-time f -1.000000
+0.002890 OPTION dummy-driver-enable b 0
+0.002894 OPTION serialize-lh-mpfit s (null)
+0.002898 OPTION use-jacobian-function i 1
+0.002902 OPTION sensor-variance-per-sec f 0.000000
+0.002907 OPTION sensor-variance f 1.000000e-04
+0.002911 OPTION disable-lighthouse i -1
+0.002915 OPTION syncs-per-run i 1
+0.002919 OPTION poser-async i 0
+0.002923 OPTION precise b 0
+0.002927 OPTION use-stationary-sensor-window i 1
+0.002931 OPTION mpfit-use-cov b 1
+0.002936 OPTION mpfit-cal-sensor-variance f 1.000000e-04
+0.002940 OPTION mpfit-model-velocity b 1
+0.002944 OPTION mpfit-record-reprojection-error f 0.000000
+0.002949 OPTION mpfit-object-up-variance f -1.000000
+0.002954 OPTION mpfit-stationary-object-up-variance f 0.010000
+0.002960 OPTION mpfit-cal-stationary-object-up-variance f 1.000000e-03
+0.002965 OPTION mpfit-lighthouse-up-variance f 0.010000
+0.002969 OPTION openvr b 0
+0.002973 OPTION libusb-log-level i 2
+0.002978 OPTION pair-device b 0
+0.002984 OPTION usb-hz-output i -1
+0.002992 OPTION usbmon-record s (null)
+0.002998 OPTION usbmon-playback s (null)
+0.003004 OPTION usbmon-record-all b 0
+0.003008 OPTION usbmon-output-all b 0
+0.003013 OPTION usbmon-output b 0
+0.003017 OPTION usbmon-only-record b 0
+0.003023 OPTION usbmon-allow-fs-config b 0
+0.003028 OPTION light-min-length i 100
+0.003033 OPTION disambiguator-verbosity i 1000
+0.003037 OPTION simulator b 0
+0.003041 OPTION simulator-attractors i 3
+0.003045 OPTION simulator-obj-sensors i 20
+0.003051 OPTION simulator-fcal-noise f 1.000000e-03
+0.003056 OPTION simulator-init-time f 2.000000
+0.003061 OPTION simulator-gyro-noise f 1.000000e-03
+0.003066 OPTION simulator-acc-noise f 1.000000e-04
+0.003071 OPTION simulator-gyro-bias f 0.100000
+0.003076 OPTION simulator-sensor-time-jitter f 0.010000
+0.003081 OPTION simulator-show-gt i 1
+0.003086 OPTION simulator-sensor-noise f 1.000000e-04
+0.003091 OPTION simulator-obj-radius f 0.050000
+0.003096 OPTION simulator-time f 0.000000
+0.003101 OPTION simulator-sensor-droprate f 0.200000
+0.003106 OPTION simulator-noise-scale f 1.000000
+0.003110 OPTION simulator-lh-gen i 1
+0.003115 OPTION simulator-lh-duty-cycle f 1.000000
+0.003220 INFO LOG Available Posers:
+0.003250 INFO LOG 	 BaryCentricSVD
+0.003268 INFO LOG 	 Dummy
+0.003281 INFO LOG 	*MPFIT
+0.003298 INFO LOG 	 KalmanOnly
+0.003314 INFO LOG Totals 4 Posers.
+0.003322 INFO LOG Using 'MPFIT' for poser
+0.003333 INFO LOG Available Disambiguators:
+0.003342 INFO LOG 	*StateBased
+0.003356 INFO LOG Totals 1 Disambiguators.
+0.003391 INFO LOG Using 'StateBased' for disambiguator
+0.000000 INFO LOG Using playback file './src/test_cases/libsurvive-extras-data/tests/tracker-cal-attempt.rec.gz' with timefactor of 0.000000 until -1.000000
+0.000000 INFO LOG Loaded drivers: GlobalSceneSolver, Playback
+0.000000 INFO LOG Force calibrate flag set -- clearing position on all lighthouses
+0.674050 INFO LOG Tracker config for [0;31mWM0[0m (16 state count)
+0.674050 INFO LOG Adding tracked object [0;31mWM0[0m from [0;32mreplay[0m
+0.674050 WM0 CONFIG  {     "device_class": "generic_tracker",     "device_pid": 8960,     "device_serial_number": "LHR-BAB3D7B1",     "device_vid": 10462,     "firmware_config": {         "button_function_5": "PA2",         "button_function_6": "PA2",         "bwd_config": "0x392B",         "charge_current_low_temp_ma": 204,         "charge_current_ma": 512,         "charge_current_nominal_ac_ma": 768,         "charge_current_nominal_usb_ma": 512,         "charge_term_current_ma": 128,         "charge_voltage_limit_mv": 4400,         "charging_low_temp_threshold_c": 15,         "haptic_pulse_width_multiplier": "1000",         "haptics": true,         "mode": "controller",         "radio": true,         "recharge_voltage_mv": 100,         "spi_flash": false,         "sys_min_voltage_mv": 3500,         "trackpad": false,         "trigger": false,         "vrc": true     },     "head": {         "plus_x": [             1,             0,             0         ],         "plus_z": [             0,             0,             -1         ],         "position": [             4.5600000930789975e-07,             0.039768997579813004,             0.051509737968444824         ]     },     "htcComposeTime": "2018-04-13 12:30:56.488000",     "imu": {         "acc_bias": [             -0.02999,             -0.05024,             -0.1507         ],         "acc_scale": [             1.001,             1,             0.9964         ],         "gyro_bias": [             -0.007964,             0.00101,             0.01951         ],         "gyro_scale": [             1.0,             1.0,             1.0         ],         "plus_x": [             3.422854177870249e-08,             -0.9999999657714582,             0         ],         "plus_z": [             0,             0,             -0.9999999315429164         ],         "position": [             0.010058400221168995,             0.018336530774831772,             0.06172512099146843         ]     },     "lighthouse_config": {         "channelMap": [             0,             1,             2,             3,             4,             5,             6,             7,             8,             9,             10,             11,             12,             13,             14,             15,             16,             17,             18,             19,             20,             21         ],         "modelNormals": [             [                 0.6824991703033447,                 0.6131781339645386,                 0.3977530896663666             ],             [                 -0.8931733965873718,                 0.44771620631217957,                 -0.04232601821422577             ],             [                 0.7094064354896545,                 -0.4095762372016907,                 0.5735763311386108             ],             [                 -0.4586949348449707,                 -0.8359968662261963,                 0.301177978515625             ],             [                 -0.81607586145401,                 0.3477179706096649,                 -0.46164095401763916             ],             [                 -0.5825632810592651,                 0.6942723393440247,                 -0.42261821031570435             ],             [                 -0.784885823726654,                 -0.4531538784503937,                 -0.42261791229248047             ],             [                 0.2071249932050705,                 0.030079999938607216,                 0.9778519868850708             ],             [                 -0.3099759519100189,                 -0.8516508340835571,                 -0.42261791229248047             ],             [                 -0.827340304851532,                 0.435027152299881,                 0.35533010959625244             ],             [                 0,                 0.9063078761100769,                 -0.42261794209480286             ],             [                 0,                 -0.8386707305908203,                 0.5446388125419617             ],             [                 0.827340304851532,                 0.435027152299881,                 0.35533010959625244             ],             [                 0.3099750280380249,                 -0.851651132106781,                 -0.4226180613040924             ],             [                 -0.2071249932050705,                 0.030079999938607216,                 0.9778519868850708             ],             [                 0.7848854660987854,                 -0.4531542658805847,                 -0.42261824011802673             ],             [                 0.5825632810592651,                 0.6942723393440247,                 -0.42261821031570435             ],             [                 0.81607586145401,                 0.3477179706096649,                 -0.46164095401763916             ],             [                 0.4586949348449707,                 -0.8359968662261963,                 0.301177978515625             ],             [                 -0.7094060182571411,                 -0.4095759987831116,                 0.5735769867897034             ],             [                 0.8931733965873718,                 0.44771620631217957,                 -0.04232601821422577             ],             [                 -0.6824991703033447,                 0.6131781339645386,                 0.3977530896663666             ]         ],         "modelPoints": [             [                 -0.026872584596276283,                 0.07037429511547089,                 0.08657677471637726             ],             [                 -0.040623437613248825,                 0.06293884664773941,                 0.08717040717601776             ],             [                 -0.02919956110417843,                 0.05648704990744591,                 0.08833834528923035             ],             [                 -0.041600000113248825,                 0.0510786697268486,                 0.08832009136676788             ],             [                 -0.03919064998626709,                 0.04681568220257759,                 0.06317214667797089             ],             [                 -0.026087814942002296,                 0.0680404007434845,                 0.05928213521838188             ],             [                 -0.03265085071325302,                 0.021165579557418823,                 0.05871999263763428             ],             [                 -0.025194043293595314,                 0.02548273093998432,                 0.06882575154304504             ],             [                 -0.008087723515927792,                 -0.00293327565304935,                 0.07438615709543228             ],             [                 -0.012746750377118587,                 -0.00011779303895309567,                 0.085626982152462             ],             [                 9.482510358793661e-05,                 0.07761043310165405,                 0.0605403296649456             ],             [                 2.292447243235074e-05,                 -0.006897017825394869,                 0.08809785544872284             ],             [                 0.012701868079602718,                 -0.00010316356929251924,                 0.08552316576242447             ],             [                 0.008454104885458946,                 -0.0029787446837872267,                 0.0743933916091919             ],             [                 0.02532135136425495,                 0.025413911789655685,                 0.06878985464572906             ],             [                 0.03239481896162033,                 0.020837023854255676,                 0.05865693837404251             ],             [                 0.02624000981450081,                 0.06800296902656555,                 0.05927039682865143             ],             [                 0.039186470210552216,                 0.04669254273176193,                 0.06331798434257507             ],             [                 0.04155135154724121,                 0.05094876512885094,                 0.08832655847072601             ],             [                 0.02911784127354622,                 0.05668708309531212,                 0.0882212370634079             ],             [                 0.04033055901527405,                 0.06314276903867722,                 0.08708345144987106             ],             [                 0.02682657726109028,                 0.07020356506109238,                 0.08653268963098526             ]         ]     },     "manufacturer": "HTC",     "model_number": "VIVE Tracker Pro MV",     "render_model": "vr_tracker_vive_1_0",     "resource_root": "",     "revision": 1,     "tracked_controller_role": "",     "type": "Lighthouse_HMD" }
+0.674050 INFO LOG Read config for [0;31mWM0[0m
+0.674050 INFO LOG Found WM0 in playback file...
+0.711173 INFO LOG Initializing general optimizer:
+0.711173 INFO LOG 	max-error: 0.100000
+0.711173 INFO LOG 	successes-to-reset: -1
+0.711173 INFO LOG 	failures-to-reset: -1
+0.711173 INFO LOG 	seed-poser: BaryCentricSVD
+1.904485 INFO LOG Adding lighthouse ch 3 (idx: 0, cnt: 1)
+1.904485 WM0 Y 3 2496771628 0 0
+1.904485 INFO LOG OOTX not set for LH 0; attaching ootx decoder using device WM0
+1.914428 INFO LOG Adding lighthouse ch 11 (idx: 1, cnt: 2)
+1.914428 WM0 Y 11 2497114271 0 0
+1.914428 INFO LOG OOTX not set for LH 1; attaching ootx decoder using device WM0
+1.924448 WM0 Y 3 2497720635 1 0
+1.928420 WM0 Y 11 2498025268 0 0
+1.944413 WM0 Y 3 2498669648 1 0
+1.948410 WM0 Y 11 2498936265 0 0
+1.964398 WM0 Y 3 2499618637 1 0
+1.968397 WM0 Y 11 2499847259 0 0
+1.976392 INFO LOG Adding lighthouse ch 7 (idx: 2, cnt: 3)
+1.976392 WM0 Y 7 2500224653 0 0
+1.976392 INFO LOG OOTX not set for LH 2; attaching ootx decoder using device WM0
+1.986429 WM0 Y 3 2500567632 1 0
+1.988438 WM0 Y 11 2500758249 0 0
+1.998377 WM0 Y 7 2501163652 0 0
+2.004379 WM0 Y 3 2501516647 1 0
+2.004379 WM0 Y 11 2501669243 1 0
+2.018367 WM0 Y 7 2502102646 0 0
+2.024365 WM0 Y 3 2502465635 0 0
+2.024365 WM0 Y 11 2502580237 1 0
+2.036394 WM0 Y 7 2503041632 1 0
+2.044373 WM0 Y 11 2503491233 0 0
+2.046356 WM0 Y 3 2503414632 0 0
+2.056377 WM0 Y 7 2503980622 0 0
+2.058344 INFO LOG Adding lighthouse ch 0 (idx: 3, cnt: 4)
+2.058344 WM0 Y 0 2504104472 1 1
+2.058344 INFO LOG OOTX not set for LH 3; attaching ootx decoder using device WM0
+2.064338 WM0 Y 11 2504402228 0 0
+2.066334 WM0 Y 3 2504363641 0 0
+2.072332 WM0 Y 7 2504919625 0 0
+2.080355 WM0 Y 0 2505063476 0 1
+2.082330 WM0 Y 11 2505313229 1 0
+2.086379 WM0 Y 3 2505312626 1 0
+2.092356 WM0 Y 7 2505858625 0 0
+2.100356 WM0 Y 0 2506022472 1 1
+2.102320 WM0 Y 11 2506224229 1 0
+2.104314 WM0 Y 3 2506261627 0 0
+2.112308 WM0 Y 7 2506797630 0 0
+2.124305 WM0 Y 0 2506981466 0 1
+2.124305 WM0 Y 11 2507135228 0 0
+2.126331 WM0 Y 3 2507210631 1 0
+2.132298 WM0 Y 7 2507736599 0 0
+2.142337 WM0 Y 0 2507940461 0 1
+2.142337 WM0 Y 11 2508046231 1 0
+2.144291 WM0 Y 3 2508159602 1 0
+2.152290 WM0 Y 7 2508675597 0 0
+2.158289 WM0 Y 11 2508957223 1 0
+2.162335 WM0 Y 0 2508899454 0 1
+2.162335 WM0 Y 3 2509108595 0 0
+2.172271 WM0 Y 7 2509614584 0 0
+2.176285 WM0 Y 11 2509868217 0 0
+2.180271 WM0 Y 0 2509858454 0 1
+2.182264 WM0 Y 3 2510057598 1 0
+2.182264 INFO LOG Gen2 reason: [0;31mWM0[0m sweep called
+2.182264 INFO LOG Detected LH gen 2 system.
+2.182264 WM0 W 3 7 2510461846 0
+2.182264 WM0 B 3 7 2510461846 0 +5.820612e-01
+2.184262 WM0 W 3 11 2510463923 0
+2.184262 WM0 B 3 11 2510463923 0 +5.958127e-01
+2.184262 WM0 W 3 15 2510464333 0
+2.184262 WM0 B 3 15 2510464333 0 +5.985272e-01
+2.188262 WM0 W 3 20 2510665166 0
+2.188262 WM0 B 3 20 2510665166 1 -1.661872e-01
+2.188262 WM0 W 3 18 2510666002 0
+2.188262 WM0 B 3 18 2510666002 1 -1.606522e-01
+2.188262 WM0 W 3 7 2510669494 1
+2.188262 WM0 B 3 7 2510669494 1 -1.375289e-01
+2.188262 WM0 W 3 12 2510670576 1
+2.188262 WM0 B 3 12 2510670576 1 -1.303652e-01
+2.192287 WM0 Y 7 2510553586 1 0
+2.198274 WM0 Y 11 2510779208 0 0
+2.198274 WM0 W 11 9 2511096185 0
+2.198274 WM0 B 11 9 2511096185 0 +9.182323e-02
+2.198274 WM0 W 11 14 2511097128 0
+2.198274 WM0 B 11 14 2511097128 0 +9.832719e-02
+2.198274 WM0 W 11 19 2511098153 0
+2.198274 WM0 B 11 19 2511098153 0 +1.053967e-01
+2.198274 WM0 W 11 6 2511098883 1
+2.198274 WM0 B 11 6 2511098883 0 +1.104350e-01
+2.198274 WM0 W 11 21 2511099017 1
+2.198274 WM0 B 11 21 2511099017 0 +1.113592e-01
+2.198274 WM0 W 11 3 2511099863 1
+2.198274 WM0 B 11 3 2511099863 0 +1.171942e-01
+2.198274 WM0 W 11 4 2511100399 1
+2.198274 WM0 B 11 4 2511100399 0 +1.208910e-01
+2.202253 WM0 Y 0 2510817455 0 1
+2.204253 WM0 W 11 9 2511344064 1
+2.204253 WM0 B 11 9 2511344064 1 -2.929251e-01
+2.204253 WM0 W 11 7 2511345252 0
+2.204253 WM0 B 11 7 2511345252 1 -2.847348e-01
+2.204253 WM0 W 11 1 2511348159 0
+2.204253 WM0 B 11 1 2511348159 1 -2.646850e-01
+2.204253 WM0 W 11 19 2511348194 1
+2.204253 WM0 B 11 19 2511348194 1 -2.644401e-01
+2.204253 WM0 W 11 21 2511349020 0
+2.204253 WM0 B 11 21 2511349020 1 -2.587466e-01
+2.206270 WM0 Y 3 2511006613 1 0
+2.206270 WM0 W 3 0 2511406968 0
+2.206270 WM0 B 3 0 2511406968 0 +5.562528e-01
+2.206270 WM0 W 3 2 2511407808 0
+2.206270 WM0 B 3 2 2511407808 0 +5.618143e-01
+2.206270 WM0 W 3 20 2511408964 1
+2.206270 WM0 B 3 20 2511408964 0 +5.694712e-01
+2.206270 WM0 W 3 18 2511409780 0
+2.206270 WM0 B 3 18 2511409780 0 +5.748704e-01
+2.206270 WM0 W 3 7 2511410850 1
+2.206270 WM0 B 3 7 2511410850 0 +5.819579e-01
+2.206270 WM0 W 3 14 2511412067 1
+2.206270 WM0 B 3 14 2511412067 0 +5.900153e-01
+2.206270 WM0 W 3 12 2511412856 1
+2.206270 WM0 B 3 12 2511412856 0 +5.952391e-01
+2.208254 WM0 W 3 15 2511413341 0
+2.208254 WM0 B 3 15 2511413341 0 +5.984468e-01
+2.210268 WM0 W 3 18 2511615009 1
+2.210268 WM0 B 3 18 2511615009 1 -1.607528e-01
+2.210268 WM0 W 3 0 2511616012 1
+2.210268 WM0 B 3 0 2511616012 1 -1.541122e-01
+2.210268 WM0 W 3 2 2511617089 0
+2.210268 WM0 B 3 2 2511617089 1 -1.469849e-01
+2.210268 WM0 W 3 7 2511618492 1
+2.210268 WM0 B 3 7 2511618492 1 -1.376927e-01
+2.210268 WM0 W 3 12 2511619579 1
+2.210268 WM0 B 3 12 2511619579 1 -1.304960e-01
+2.212246 WM0 Y 7 2511492595 0 0
+2.212246 previous_LH1 EXTERNAL_POSE 0.000000 2.090661 1.335139 -0.022786 -0.038292 0.628555 0.776488 
+2.212246 previous_LH0 EXTERNAL_POSE -0.697609 -1.995600 1.469591 -0.687723 -0.685290 0.209591 0.116129 
+2.212246 replay_WM0 EXTERNAL_POSE 0.023512 0.006300 -0.008508 0.033098 -0.640820 0.766865 -0.013105 
+2.212246 replay_WM0 EXTERNAL_VELOCITY 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+2.214251 WM0 Y 11 2511690201 1 0
+2.214251 WM0 W 11 9 2512007167 1
+2.214251 WM0 B 11 9 2512007167 0 +9.174602e-02
+2.214251 WM0 W 11 14 2512008122 0
+2.214251 WM0 B 11 14 2512008122 0 +9.832927e-02
+2.214251 WM0 W 11 19 2512009147 0
+2.214251 WM0 B 11 19 2512009147 0 +1.053988e-01
+2.214251 WM0 W 11 7 2512009551 1
+2.214251 WM0 B 11 7 2512009551 0 +1.081886e-01
+2.214251 WM0 W 11 21 2512010006 1
+2.214251 WM0 B 11 21 2512010006 0 +1.113268e-01
+2.216245 WM0 W 11 3 2512010852 1
+2.216245 WM0 B 11 3 2512010852 0 +1.171617e-01
+2.216245 WM0 W 11 4 2512011401 0
+2.216245 WM0 B 11 4 2512011401 0 +1.209448e-01
+2.218242 WM0 W 11 1 2512011512 1
+2.218242 WM0 B 11 1 2512011512 0 +1.217138e-01
+2.218242 WM0 Y 0 2511776457 1 1
+2.218242 replay_WM0 EXTERNAL_POSE 0.023362 0.006005 -0.008044 0.031069 -0.640635 0.766933 -0.020865 
+2.218242 replay_WM0 EXTERNAL_VELOCITY 0.000000 0.000000 -0.000000 0.000002 -0.000000 0.000000 
+2.222241 WM0 W 11 11 2512254782 0
+2.222241 WM0 B 11 11 2512254782 1 -2.948338e-01
